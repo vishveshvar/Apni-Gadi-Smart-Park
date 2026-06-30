@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.apnigadi.smartpark.app-mergeDebugResources-39:/values-v18/values-v18.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\LENOVO\\.gradle\\caches\\9.3.0\\transforms\\b5d70fc7a391f8722eb98ee193f34b2c\\workspace\\transformed\\appcompat-1.7.0\\res\\values-v18\\values-v18.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "48",
+                        "endOffsets": "99"
+                    }
+                }
+            ]
+        }
+    ]
+}

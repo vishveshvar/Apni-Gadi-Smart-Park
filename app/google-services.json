@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "598740238340",
+    "project_id": "apni-gadi-smart-park",
+    "storage_bucket": "apni-gadi-smart-park.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:598740238340:android:2972d109a1e118c276f551",
+        "android_client_info": {
+          "package_name": "com.apnigadi.smartpark"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB-j1fMheAhLOX5MtKxEs4aqhQ2G0Y1US0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

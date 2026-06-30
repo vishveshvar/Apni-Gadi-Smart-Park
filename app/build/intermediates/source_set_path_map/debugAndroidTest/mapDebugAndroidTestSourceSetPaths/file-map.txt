@@ -1,0 +1,7 @@
+com.apnigadi.smartpark.test.app-jetified-core-1.5.0-0 C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\2b88fbc77571c2b7dddd49c76ef4efdf\workspace\transformed\jetified-core-1.5.0\res
+com.apnigadi.smartpark.test.app-jetified-annotation-experimental-1.4.0-1 C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\890f0b0c0ec37eb06fd91d3bd3525da8\workspace\transformed\jetified-annotation-experimental-1.4.0\res
+com.apnigadi.smartpark.test.app-androidTest-2 C:\projects\vehicleparkingapp\app\build\generated\res\resValues\androidTest\debug
+com.apnigadi.smartpark.test.app-updated_navigation_xml-3 C:\projects\vehicleparkingapp\app\build\generated\updated_navigation_xml\debugAndroidTest
+com.apnigadi.smartpark.test.app-mergeDebugAndroidTestResources-4 C:\projects\vehicleparkingapp\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.apnigadi.smartpark.test.app-mergeDebugAndroidTestResources-5 C:\projects\vehicleparkingapp\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.apnigadi.smartpark.test.app-debugAndroidTest-6 C:\projects\vehicleparkingapp\app\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources

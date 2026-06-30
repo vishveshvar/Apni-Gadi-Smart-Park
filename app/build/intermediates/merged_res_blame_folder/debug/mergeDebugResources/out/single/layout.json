@@ -1,0 +1,46 @@
+[
+    {
+        "merged": "com.apnigadi.smartpark.app-mergeDebugResources-40:/layout/activity_places.xml",
+        "source": "com.apnigadi.smartpark.app-main-43:/layout/activity_places.xml"
+    },
+    {
+        "merged": "com.apnigadi.smartpark.app-mergeDebugResources-40:/layout/activity_dashboard.xml",
+        "source": "com.apnigadi.smartpark.app-main-43:/layout/activity_dashboard.xml"
+    },
+    {
+        "merged": "com.apnigadi.smartpark.app-mergeDebugResources-40:/layout/activity_login.xml",
+        "source": "com.apnigadi.smartpark.app-main-43:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.apnigadi.smartpark.app-mergeDebugResources-40:/layout/activity_booking.xml",
+        "source": "com.apnigadi.smartpark.app-main-43:/layout/activity_booking.xml"
+    },
+    {
+        "merged": "com.apnigadi.smartpark.app-mergeDebugResources-40:/layout/activity_splash.xml",
+        "source": "com.apnigadi.smartpark.app-main-43:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "com.apnigadi.smartpark.app-mergeDebugResources-40:/layout/activity_forgot_password.xml",
+        "source": "com.apnigadi.smartpark.app-main-43:/layout/activity_forgot_password.xml"
+    },
+    {
+        "merged": "com.apnigadi.smartpark.app-mergeDebugResources-40:/layout/item_place.xml",
+        "source": "com.apnigadi.smartpark.app-main-43:/layout/item_place.xml"
+    },
+    {
+        "merged": "com.apnigadi.smartpark.app-mergeDebugResources-40:/layout/item_slot.xml",
+        "source": "com.apnigadi.smartpark.app-main-43:/layout/item_slot.xml"
+    },
+    {
+        "merged": "com.apnigadi.smartpark.app-mergeDebugResources-40:/layout/activity_slots.xml",
+        "source": "com.apnigadi.smartpark.app-main-43:/layout/activity_slots.xml"
+    },
+    {
+        "merged": "com.apnigadi.smartpark.app-mergeDebugResources-40:/layout/activity_register.xml",
+        "source": "com.apnigadi.smartpark.app-main-43:/layout/activity_register.xml"
+    },
+    {
+        "merged": "com.apnigadi.smartpark.app-mergeDebugResources-40:/layout/nav_header.xml",
+        "source": "com.apnigadi.smartpark.app-main-43:/layout/nav_header.xml"
+    }
+]

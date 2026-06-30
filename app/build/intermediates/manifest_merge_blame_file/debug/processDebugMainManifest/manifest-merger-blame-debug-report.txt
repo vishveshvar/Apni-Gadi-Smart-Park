@@ -1,0 +1,394 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.apnigadi.smartpark"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="26"
+9        android:targetSdkVersion="34" />
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->C:\projects\vehicleparkingapp\app\src\main\AndroidManifest.xml:5:5-67
+11-->C:\projects\vehicleparkingapp\app\src\main\AndroidManifest.xml:5:22-64
+12    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+12-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\015a843b402f9cd370b3aaf5485678b4\workspace\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:26:5-79
+12-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\015a843b402f9cd370b3aaf5485678b4\workspace\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:26:22-76
+13    <uses-permission android:name="com.google.android.providers.gsf.permission.READ_GSERVICES" />
+13-->[com.google.android.recaptcha:recaptcha:18.4.0] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\412423f883290c9d0042ef6840a2ef37\workspace\transformed\jetified-recaptcha-18.4.0\AndroidManifest.xml:9:5-98
+13-->[com.google.android.recaptcha:recaptcha:18.4.0] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\412423f883290c9d0042ef6840a2ef37\workspace\transformed\jetified-recaptcha-18.4.0\AndroidManifest.xml:9:22-95
+14
+15    <permission
+15-->[androidx.core:core:1.13.0] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\04e5c5872b57791289dd9972d21d2571\workspace\transformed\core-1.13.0\AndroidManifest.xml:22:5-24:47
+16        android:name="com.apnigadi.smartpark.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+16-->[androidx.core:core:1.13.0] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\04e5c5872b57791289dd9972d21d2571\workspace\transformed\core-1.13.0\AndroidManifest.xml:23:9-81
+17        android:protectionLevel="signature" />
+17-->[androidx.core:core:1.13.0] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\04e5c5872b57791289dd9972d21d2571\workspace\transformed\core-1.13.0\AndroidManifest.xml:24:9-44
+18
+19    <uses-permission android:name="com.apnigadi.smartpark.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+19-->[androidx.core:core:1.13.0] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\04e5c5872b57791289dd9972d21d2571\workspace\transformed\core-1.13.0\AndroidManifest.xml:26:5-97
+19-->[androidx.core:core:1.13.0] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\04e5c5872b57791289dd9972d21d2571\workspace\transformed\core-1.13.0\AndroidManifest.xml:26:22-94
+20
+21    <application
+21-->C:\projects\vehicleparkingapp\app\src\main\AndroidManifest.xml:7:5-69:19
+22        android:name="com.apnigadi.smartpark.SmartParkApplication"
+22-->C:\projects\vehicleparkingapp\app\src\main\AndroidManifest.xml:8:9-45
+23        android:allowBackup="true"
+23-->C:\projects\vehicleparkingapp\app\src\main\AndroidManifest.xml:9:9-35
+24        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+24-->[androidx.core:core:1.13.0] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\04e5c5872b57791289dd9972d21d2571\workspace\transformed\core-1.13.0\AndroidManifest.xml:28:18-86
+25        android:dataExtractionRules="@xml/data_extraction_rules"
+25-->C:\projects\vehicleparkingapp\app\src\main\AndroidManifest.xml:10:9-65
+26        android:debuggable="true"
+27        android:extractNativeLibs="false"
+28        android:fullBackupContent="@xml/backup_rules"
+28-->C:\projects\vehicleparkingapp\app\src\main\AndroidManifest.xml:11:9-54
+29        android:icon="@mipmap/ic_launcher"
+29-->C:\projects\vehicleparkingapp\app\src\main\AndroidManifest.xml:12:9-43
+30        android:label="@string/app_name"
+30-->C:\projects\vehicleparkingapp\app\src\main\AndroidManifest.xml:13:9-41
+31        android:roundIcon="@mipmap/ic_launcher_round"
+31-->C:\projects\vehicleparkingapp\app\src\main\AndroidManifest.xml:14:9-54
+32        android:supportsRtl="true"
+32-->C:\projects\vehicleparkingapp\app\src\main\AndroidManifest.xml:15:9-35
+33        android:theme="@style/Theme.SmartPark" >
+33-->C:\projects\vehicleparkingapp\app\src\main\AndroidManifest.xml:16:9-47
+34
+35        <!-- Splash / Entry Point -->
+36        <activity
+36-->C:\projects\vehicleparkingapp\app\src\main\AndroidManifest.xml:20:9-31:20
+37            android:name="com.apnigadi.smartpark.ui.auth.SplashActivity"
+37-->C:\projects\vehicleparkingapp\app\src\main\AndroidManifest.xml:21:13-51
+38            android:exported="true"
+38-->C:\projects\vehicleparkingapp\app\src\main\AndroidManifest.xml:22:13-36
+39            android:theme="@style/Theme.SmartPark.Splash" >
+39-->C:\projects\vehicleparkingapp\app\src\main\AndroidManifest.xml:23:13-58
+40            <intent-filter>
+40-->C:\projects\vehicleparkingapp\app\src\main\AndroidManifest.xml:25:13-29:29
+41                <action android:name="android.intent.action.MAIN" />
+41-->C:\projects\vehicleparkingapp\app\src\main\AndroidManifest.xml:26:17-69
+41-->C:\projects\vehicleparkingapp\app\src\main\AndroidManifest.xml:26:25-66
+42
+43                <category android:name="android.intent.category.LAUNCHER" />
+43-->C:\projects\vehicleparkingapp\app\src\main\AndroidManifest.xml:28:17-77
+43-->C:\projects\vehicleparkingapp\app\src\main\AndroidManifest.xml:28:27-74
+44            </intent-filter>
+45        </activity>
+46
+47        <!-- Authentication -->
+48        <activity
+48-->C:\projects\vehicleparkingapp\app\src\main\AndroidManifest.xml:34:9-37:58
+49            android:name="com.apnigadi.smartpark.ui.auth.LoginActivity"
+49-->C:\projects\vehicleparkingapp\app\src\main\AndroidManifest.xml:35:13-50
+50            android:exported="false"
+50-->C:\projects\vehicleparkingapp\app\src\main\AndroidManifest.xml:36:13-37
+51            android:windowSoftInputMode="adjustResize" />
+51-->C:\projects\vehicleparkingapp\app\src\main\AndroidManifest.xml:37:13-55
+52        <activity
+52-->C:\projects\vehicleparkingapp\app\src\main\AndroidManifest.xml:39:9-42:58
+53            android:name="com.apnigadi.smartpark.ui.auth.RegisterActivity"
+53-->C:\projects\vehicleparkingapp\app\src\main\AndroidManifest.xml:40:13-53
+54            android:exported="false"
+54-->C:\projects\vehicleparkingapp\app\src\main\AndroidManifest.xml:41:13-37
+55            android:windowSoftInputMode="adjustResize" />
+55-->C:\projects\vehicleparkingapp\app\src\main\AndroidManifest.xml:42:13-55
+56        <activity
+56-->C:\projects\vehicleparkingapp\app\src\main\AndroidManifest.xml:44:9-47:58
+57            android:name="com.apnigadi.smartpark.ui.auth.ForgotPasswordActivity"
+57-->C:\projects\vehicleparkingapp\app\src\main\AndroidManifest.xml:45:13-59
+58            android:exported="false"
+58-->C:\projects\vehicleparkingapp\app\src\main\AndroidManifest.xml:46:13-37
+59            android:windowSoftInputMode="adjustResize" />
+59-->C:\projects\vehicleparkingapp\app\src\main\AndroidManifest.xml:47:13-55
+60
+61        <!-- Dashboard -->
+62        <activity
+62-->C:\projects\vehicleparkingapp\app\src\main\AndroidManifest.xml:50:9-52:40
+63            android:name="com.apnigadi.smartpark.ui.dashboard.DashboardActivity"
+63-->C:\projects\vehicleparkingapp\app\src\main\AndroidManifest.xml:51:13-59
+64            android:exported="false" />
+64-->C:\projects\vehicleparkingapp\app\src\main\AndroidManifest.xml:52:13-37
+65
+66        <!-- Places -->
+67        <activity
+67-->C:\projects\vehicleparkingapp\app\src\main\AndroidManifest.xml:55:9-57:40
+68            android:name="com.apnigadi.smartpark.ui.places.PlacesActivity"
+68-->C:\projects\vehicleparkingapp\app\src\main\AndroidManifest.xml:56:13-53
+69            android:exported="false" />
+69-->C:\projects\vehicleparkingapp\app\src\main\AndroidManifest.xml:57:13-37
+70        <activity
+70-->C:\projects\vehicleparkingapp\app\src\main\AndroidManifest.xml:60:9-62:40
+71            android:name="com.apnigadi.smartpark.ui.parkingslots.SlotsActivity"
+71-->C:\projects\vehicleparkingapp\app\src\main\AndroidManifest.xml:61:13-58
+72            android:exported="false" />
+72-->C:\projects\vehicleparkingapp\app\src\main\AndroidManifest.xml:62:13-37
+73        <!-- Booking -->
+74        <activity
+74-->C:\projects\vehicleparkingapp\app\src\main\AndroidManifest.xml:64:9-66:40
+75            android:name="com.apnigadi.smartpark.ui.booking.BookingActivity"
+75-->C:\projects\vehicleparkingapp\app\src\main\AndroidManifest.xml:65:13-55
+76            android:exported="false" />
+76-->C:\projects\vehicleparkingapp\app\src\main\AndroidManifest.xml:66:13-37
+77        <activity
+77-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\015a843b402f9cd370b3aaf5485678b4\workspace\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:29:9-46:20
+78            android:name="com.google.firebase.auth.internal.GenericIdpActivity"
+78-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\015a843b402f9cd370b3aaf5485678b4\workspace\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:30:13-80
+79            android:excludeFromRecents="true"
+79-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\015a843b402f9cd370b3aaf5485678b4\workspace\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:31:13-46
+80            android:exported="true"
+80-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\015a843b402f9cd370b3aaf5485678b4\workspace\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:32:13-36
+81            android:launchMode="singleTask"
+81-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\015a843b402f9cd370b3aaf5485678b4\workspace\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:33:13-44
+82            android:theme="@android:style/Theme.Translucent.NoTitleBar" >
+82-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\015a843b402f9cd370b3aaf5485678b4\workspace\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:34:13-72
+83            <intent-filter>
+83-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\015a843b402f9cd370b3aaf5485678b4\workspace\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:35:13-45:29
+84                <action android:name="android.intent.action.VIEW" />
+84-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\015a843b402f9cd370b3aaf5485678b4\workspace\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:36:17-69
+84-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\015a843b402f9cd370b3aaf5485678b4\workspace\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:36:25-66
+85
+86                <category android:name="android.intent.category.DEFAULT" />
+86-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\015a843b402f9cd370b3aaf5485678b4\workspace\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:38:17-76
+86-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\015a843b402f9cd370b3aaf5485678b4\workspace\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:38:27-73
+87                <category android:name="android.intent.category.BROWSABLE" />
+87-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\015a843b402f9cd370b3aaf5485678b4\workspace\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:39:17-78
+87-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\015a843b402f9cd370b3aaf5485678b4\workspace\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:39:27-75
+88
+89                <data
+89-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\015a843b402f9cd370b3aaf5485678b4\workspace\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:41:17-44:51
+90                    android:host="firebase.auth"
+90-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\015a843b402f9cd370b3aaf5485678b4\workspace\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:42:21-49
+91                    android:path="/"
+91-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\015a843b402f9cd370b3aaf5485678b4\workspace\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:43:21-37
+92                    android:scheme="genericidp" />
+92-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\015a843b402f9cd370b3aaf5485678b4\workspace\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:44:21-48
+93            </intent-filter>
+94        </activity>
+95        <activity
+95-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\015a843b402f9cd370b3aaf5485678b4\workspace\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:47:9-64:20
+96            android:name="com.google.firebase.auth.internal.RecaptchaActivity"
+96-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\015a843b402f9cd370b3aaf5485678b4\workspace\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:48:13-79
+97            android:excludeFromRecents="true"
+97-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\015a843b402f9cd370b3aaf5485678b4\workspace\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:49:13-46
+98            android:exported="true"
+98-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\015a843b402f9cd370b3aaf5485678b4\workspace\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:50:13-36
+99            android:launchMode="singleTask"
+99-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\015a843b402f9cd370b3aaf5485678b4\workspace\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:51:13-44
+100            android:theme="@android:style/Theme.Translucent.NoTitleBar" >
+100-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\015a843b402f9cd370b3aaf5485678b4\workspace\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:52:13-72
+101            <intent-filter>
+101-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\015a843b402f9cd370b3aaf5485678b4\workspace\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:53:13-63:29
+102                <action android:name="android.intent.action.VIEW" />
+102-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\015a843b402f9cd370b3aaf5485678b4\workspace\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:36:17-69
+102-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\015a843b402f9cd370b3aaf5485678b4\workspace\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:36:25-66
+103
+104                <category android:name="android.intent.category.DEFAULT" />
+104-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\015a843b402f9cd370b3aaf5485678b4\workspace\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:38:17-76
+104-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\015a843b402f9cd370b3aaf5485678b4\workspace\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:38:27-73
+105                <category android:name="android.intent.category.BROWSABLE" />
+105-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\015a843b402f9cd370b3aaf5485678b4\workspace\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:39:17-78
+105-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\015a843b402f9cd370b3aaf5485678b4\workspace\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:39:27-75
+106
+107                <data
+107-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\015a843b402f9cd370b3aaf5485678b4\workspace\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:41:17-44:51
+108                    android:host="firebase.auth"
+108-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\015a843b402f9cd370b3aaf5485678b4\workspace\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:42:21-49
+109                    android:path="/"
+109-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\015a843b402f9cd370b3aaf5485678b4\workspace\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:43:21-37
+110                    android:scheme="recaptcha" />
+110-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\015a843b402f9cd370b3aaf5485678b4\workspace\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:44:21-48
+111            </intent-filter>
+112        </activity>
+113
+114        <service
+114-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\015a843b402f9cd370b3aaf5485678b4\workspace\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:66:9-72:19
+115            android:name="com.google.firebase.components.ComponentDiscoveryService"
+115-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\015a843b402f9cd370b3aaf5485678b4\workspace\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:67:13-84
+116            android:directBootAware="true"
+116-->[com.google.firebase:firebase-common:21.0.0] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\33acc0a21228d02322cdf2658f480477\workspace\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:32:13-43
+117            android:exported="false" >
+117-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\015a843b402f9cd370b3aaf5485678b4\workspace\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:68:13-37
+118            <meta-data
+118-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\015a843b402f9cd370b3aaf5485678b4\workspace\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:69:13-71:85
+119                android:name="com.google.firebase.components:com.google.firebase.auth.FirebaseAuthRegistrar"
+119-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\015a843b402f9cd370b3aaf5485678b4\workspace\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:70:17-109
+120                android:value="com.google.firebase.components.ComponentRegistrar" />
+120-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\015a843b402f9cd370b3aaf5485678b4\workspace\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:71:17-82
+121            <meta-data
+121-->[com.google.firebase:firebase-firestore:25.0.0] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\4b8ed7ff0d361bc69b68f387f579983d\workspace\transformed\jetified-firebase-firestore-25.0.0\AndroidManifest.xml:17:13-19:85
+122                android:name="com.google.firebase.components:com.google.firebase.firestore.FirebaseFirestoreKtxRegistrar"
+122-->[com.google.firebase:firebase-firestore:25.0.0] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\4b8ed7ff0d361bc69b68f387f579983d\workspace\transformed\jetified-firebase-firestore-25.0.0\AndroidManifest.xml:18:17-122
+123                android:value="com.google.firebase.components.ComponentRegistrar" />
+123-->[com.google.firebase:firebase-firestore:25.0.0] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\4b8ed7ff0d361bc69b68f387f579983d\workspace\transformed\jetified-firebase-firestore-25.0.0\AndroidManifest.xml:19:17-82
+124            <meta-data
+124-->[com.google.firebase:firebase-firestore:25.0.0] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\4b8ed7ff0d361bc69b68f387f579983d\workspace\transformed\jetified-firebase-firestore-25.0.0\AndroidManifest.xml:20:13-22:85
+125                android:name="com.google.firebase.components:com.google.firebase.firestore.FirestoreRegistrar"
+125-->[com.google.firebase:firebase-firestore:25.0.0] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\4b8ed7ff0d361bc69b68f387f579983d\workspace\transformed\jetified-firebase-firestore-25.0.0\AndroidManifest.xml:21:17-111
+126                android:value="com.google.firebase.components.ComponentRegistrar" />
+126-->[com.google.firebase:firebase-firestore:25.0.0] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\4b8ed7ff0d361bc69b68f387f579983d\workspace\transformed\jetified-firebase-firestore-25.0.0\AndroidManifest.xml:22:17-82
+127            <meta-data
+127-->[com.google.firebase:firebase-common-ktx:21.0.0] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\b887c91aa9498b113dcab5b0456c0406\workspace\transformed\jetified-firebase-common-ktx-21.0.0\AndroidManifest.xml:12:13-14:85
+128                android:name="com.google.firebase.components:com.google.firebase.ktx.FirebaseCommonLegacyRegistrar"
+128-->[com.google.firebase:firebase-common-ktx:21.0.0] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\b887c91aa9498b113dcab5b0456c0406\workspace\transformed\jetified-firebase-common-ktx-21.0.0\AndroidManifest.xml:13:17-116
+129                android:value="com.google.firebase.components.ComponentRegistrar" />
+129-->[com.google.firebase:firebase-common-ktx:21.0.0] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\b887c91aa9498b113dcab5b0456c0406\workspace\transformed\jetified-firebase-common-ktx-21.0.0\AndroidManifest.xml:14:17-82
+130            <meta-data
+130-->[com.google.firebase:firebase-common:21.0.0] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\33acc0a21228d02322cdf2658f480477\workspace\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:35:13-37:85
+131                android:name="com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar"
+131-->[com.google.firebase:firebase-common:21.0.0] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\33acc0a21228d02322cdf2658f480477\workspace\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:36:17-109
+132                android:value="com.google.firebase.components.ComponentRegistrar" />
+132-->[com.google.firebase:firebase-common:21.0.0] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\33acc0a21228d02322cdf2658f480477\workspace\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:37:17-82
+133        </service>
+134        <service
+134-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\331f07c784b01992b3b47b2fdadb274f\workspace\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:24:9-32:19
+135            android:name="androidx.credentials.playservices.CredentialProviderMetadataHolder"
+135-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\331f07c784b01992b3b47b2fdadb274f\workspace\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:25:13-94
+136            android:enabled="true"
+136-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\331f07c784b01992b3b47b2fdadb274f\workspace\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:26:13-35
+137            android:exported="false" >
+137-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\331f07c784b01992b3b47b2fdadb274f\workspace\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:27:13-37
+138            <meta-data
+138-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\331f07c784b01992b3b47b2fdadb274f\workspace\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:29:13-31:104
+139                android:name="androidx.credentials.CREDENTIAL_PROVIDER_KEY"
+139-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\331f07c784b01992b3b47b2fdadb274f\workspace\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:30:17-76
+140                android:value="androidx.credentials.playservices.CredentialProviderPlayServicesImpl" />
+140-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\331f07c784b01992b3b47b2fdadb274f\workspace\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:31:17-101
+141        </service>
+142
+143        <activity
+143-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\331f07c784b01992b3b47b2fdadb274f\workspace\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:34:9-41:20
+144            android:name="androidx.credentials.playservices.HiddenActivity"
+144-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\331f07c784b01992b3b47b2fdadb274f\workspace\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:35:13-76
+145            android:configChanges="orientation|screenSize|screenLayout|keyboardHidden"
+145-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\331f07c784b01992b3b47b2fdadb274f\workspace\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:36:13-87
+146            android:enabled="true"
+146-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\331f07c784b01992b3b47b2fdadb274f\workspace\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:37:13-35
+147            android:exported="false"
+147-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\331f07c784b01992b3b47b2fdadb274f\workspace\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:38:13-37
+148            android:fitsSystemWindows="true"
+148-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\331f07c784b01992b3b47b2fdadb274f\workspace\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:39:13-45
+149            android:theme="@style/Theme.Hidden" >
+149-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\331f07c784b01992b3b47b2fdadb274f\workspace\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:40:13-48
+150        </activity>
+151        <activity
+151-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\67244a75ca35824905b0f10df2bce393\workspace\transformed\jetified-play-services-auth-20.7.0\AndroidManifest.xml:23:9-27:75
+152            android:name="com.google.android.gms.auth.api.signin.internal.SignInHubActivity"
+152-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\67244a75ca35824905b0f10df2bce393\workspace\transformed\jetified-play-services-auth-20.7.0\AndroidManifest.xml:24:13-93
+153            android:excludeFromRecents="true"
+153-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\67244a75ca35824905b0f10df2bce393\workspace\transformed\jetified-play-services-auth-20.7.0\AndroidManifest.xml:25:13-46
+154            android:exported="false"
+154-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\67244a75ca35824905b0f10df2bce393\workspace\transformed\jetified-play-services-auth-20.7.0\AndroidManifest.xml:26:13-37
+155            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+155-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\67244a75ca35824905b0f10df2bce393\workspace\transformed\jetified-play-services-auth-20.7.0\AndroidManifest.xml:27:13-72
+156        <!--
+157            Service handling Google Sign-In user revocation. For apps that do not integrate with
+158            Google Sign-In, this service will never be started.
+159        -->
+160        <service
+160-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\67244a75ca35824905b0f10df2bce393\workspace\transformed\jetified-play-services-auth-20.7.0\AndroidManifest.xml:33:9-37:51
+161            android:name="com.google.android.gms.auth.api.signin.RevocationBoundService"
+161-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\67244a75ca35824905b0f10df2bce393\workspace\transformed\jetified-play-services-auth-20.7.0\AndroidManifest.xml:34:13-89
+162            android:exported="true"
+162-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\67244a75ca35824905b0f10df2bce393\workspace\transformed\jetified-play-services-auth-20.7.0\AndroidManifest.xml:35:13-36
+163            android:permission="com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION"
+163-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\67244a75ca35824905b0f10df2bce393\workspace\transformed\jetified-play-services-auth-20.7.0\AndroidManifest.xml:36:13-107
+164            android:visibleToInstantApps="true" />
+164-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\67244a75ca35824905b0f10df2bce393\workspace\transformed\jetified-play-services-auth-20.7.0\AndroidManifest.xml:37:13-48
+165
+166        <provider
+166-->[com.google.firebase:firebase-common:21.0.0] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\33acc0a21228d02322cdf2658f480477\workspace\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:23:9-28:39
+167            android:name="com.google.firebase.provider.FirebaseInitProvider"
+167-->[com.google.firebase:firebase-common:21.0.0] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\33acc0a21228d02322cdf2658f480477\workspace\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:24:13-77
+168            android:authorities="com.apnigadi.smartpark.firebaseinitprovider"
+168-->[com.google.firebase:firebase-common:21.0.0] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\33acc0a21228d02322cdf2658f480477\workspace\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:25:13-72
+169            android:directBootAware="true"
+169-->[com.google.firebase:firebase-common:21.0.0] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\33acc0a21228d02322cdf2658f480477\workspace\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:26:13-43
+170            android:exported="false"
+170-->[com.google.firebase:firebase-common:21.0.0] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\33acc0a21228d02322cdf2658f480477\workspace\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:27:13-37
+171            android:initOrder="100" />
+171-->[com.google.firebase:firebase-common:21.0.0] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\33acc0a21228d02322cdf2658f480477\workspace\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:28:13-36
+172
+173        <activity
+173-->[com.google.android.gms:play-services-base:18.0.1] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\ac1fb1fd80f91296b3ccd838603002fb\workspace\transformed\jetified-play-services-base-18.0.1\AndroidManifest.xml:20:9-22:45
+174            android:name="com.google.android.gms.common.api.GoogleApiActivity"
+174-->[com.google.android.gms:play-services-base:18.0.1] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\ac1fb1fd80f91296b3ccd838603002fb\workspace\transformed\jetified-play-services-base-18.0.1\AndroidManifest.xml:20:19-85
+175            android:exported="false"
+175-->[com.google.android.gms:play-services-base:18.0.1] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\ac1fb1fd80f91296b3ccd838603002fb\workspace\transformed\jetified-play-services-base-18.0.1\AndroidManifest.xml:22:19-43
+176            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+176-->[com.google.android.gms:play-services-base:18.0.1] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\ac1fb1fd80f91296b3ccd838603002fb\workspace\transformed\jetified-play-services-base-18.0.1\AndroidManifest.xml:21:19-78
+177
+178        <provider
+178-->[androidx.emoji2:emoji2:1.3.0] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\35d7d26b8906c1eee9810604bf0a7a77\workspace\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+179            android:name="androidx.startup.InitializationProvider"
+179-->[androidx.emoji2:emoji2:1.3.0] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\35d7d26b8906c1eee9810604bf0a7a77\workspace\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:25:13-67
+180            android:authorities="com.apnigadi.smartpark.androidx-startup"
+180-->[androidx.emoji2:emoji2:1.3.0] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\35d7d26b8906c1eee9810604bf0a7a77\workspace\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:26:13-68
+181            android:exported="false" >
+181-->[androidx.emoji2:emoji2:1.3.0] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\35d7d26b8906c1eee9810604bf0a7a77\workspace\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:27:13-37
+182            <meta-data
+182-->[androidx.emoji2:emoji2:1.3.0] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\35d7d26b8906c1eee9810604bf0a7a77\workspace\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+183                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+183-->[androidx.emoji2:emoji2:1.3.0] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\35d7d26b8906c1eee9810604bf0a7a77\workspace\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:30:17-75
+184                android:value="androidx.startup" />
+184-->[androidx.emoji2:emoji2:1.3.0] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\35d7d26b8906c1eee9810604bf0a7a77\workspace\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:31:17-49
+185            <meta-data
+185-->[androidx.lifecycle:lifecycle-process:2.8.2] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\064aceb01a65c728eb90bca32f072eff\workspace\transformed\jetified-lifecycle-process-2.8.2\AndroidManifest.xml:29:13-31:52
+186                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+186-->[androidx.lifecycle:lifecycle-process:2.8.2] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\064aceb01a65c728eb90bca32f072eff\workspace\transformed\jetified-lifecycle-process-2.8.2\AndroidManifest.xml:30:17-78
+187                android:value="androidx.startup" />
+187-->[androidx.lifecycle:lifecycle-process:2.8.2] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\064aceb01a65c728eb90bca32f072eff\workspace\transformed\jetified-lifecycle-process-2.8.2\AndroidManifest.xml:31:17-49
+188            <meta-data
+188-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\316fa324cfb14b903dd67891fa9c309b\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:29:13-31:52
+189                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+189-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\316fa324cfb14b903dd67891fa9c309b\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:30:17-85
+190                android:value="androidx.startup" />
+190-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\316fa324cfb14b903dd67891fa9c309b\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:31:17-49
+191        </provider>
+192
+193        <meta-data
+193-->[com.google.android.gms:play-services-basement:18.3.0] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\64232c49359c457f502467d6c5a46e41\workspace\transformed\jetified-play-services-basement-18.3.0\AndroidManifest.xml:21:9-23:69
+194            android:name="com.google.android.gms.version"
+194-->[com.google.android.gms:play-services-basement:18.3.0] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\64232c49359c457f502467d6c5a46e41\workspace\transformed\jetified-play-services-basement-18.3.0\AndroidManifest.xml:22:13-58
+195            android:value="@integer/google_play_services_version" />
+195-->[com.google.android.gms:play-services-basement:18.3.0] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\64232c49359c457f502467d6c5a46e41\workspace\transformed\jetified-play-services-basement-18.3.0\AndroidManifest.xml:23:13-66
+196
+197        <receiver
+197-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\316fa324cfb14b903dd67891fa9c309b\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:34:9-52:20
+198            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+198-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\316fa324cfb14b903dd67891fa9c309b\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:35:13-76
+199            android:directBootAware="false"
+199-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\316fa324cfb14b903dd67891fa9c309b\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:36:13-44
+200            android:enabled="true"
+200-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\316fa324cfb14b903dd67891fa9c309b\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:37:13-35
+201            android:exported="true"
+201-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\316fa324cfb14b903dd67891fa9c309b\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:38:13-36
+202            android:permission="android.permission.DUMP" >
+202-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\316fa324cfb14b903dd67891fa9c309b\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:39:13-57
+203            <intent-filter>
+203-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\316fa324cfb14b903dd67891fa9c309b\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:40:13-42:29
+204                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+204-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\316fa324cfb14b903dd67891fa9c309b\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:41:17-91
+204-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\316fa324cfb14b903dd67891fa9c309b\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:41:25-88
+205            </intent-filter>
+206            <intent-filter>
+206-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\316fa324cfb14b903dd67891fa9c309b\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:43:13-45:29
+207                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+207-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\316fa324cfb14b903dd67891fa9c309b\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:44:17-85
+207-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\316fa324cfb14b903dd67891fa9c309b\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:44:25-82
+208            </intent-filter>
+209            <intent-filter>
+209-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\316fa324cfb14b903dd67891fa9c309b\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:46:13-48:29
+210                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+210-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\316fa324cfb14b903dd67891fa9c309b\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:47:17-88
+210-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\316fa324cfb14b903dd67891fa9c309b\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:47:25-85
+211            </intent-filter>
+212            <intent-filter>
+212-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\316fa324cfb14b903dd67891fa9c309b\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:49:13-51:29
+213                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+213-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\316fa324cfb14b903dd67891fa9c309b\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:50:17-95
+213-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\LENOVO\.gradle\caches\9.3.0\transforms\316fa324cfb14b903dd67891fa9c309b\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:50:25-92
+214            </intent-filter>
+215        </receiver>
+216    </application>
+217
+218</manifest>

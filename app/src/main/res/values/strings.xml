@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Apni Gadi Smart Park</string>
+    <string name="logo_desc">App Logo</string>
+
+    <!-- Splash Screen -->
+    <string name="splash_title">Apni Gadi</string>
+    <string name="splash_subtitle">Smart Parking Solutions</string>
+    <string name="loading_text">Initializing security protocols…</string>
+
+    <!-- General Auth Strings -->
+    <string name="email_hint">Email Address</string>
+    <string name="password_hint">Password</string>
+    <string name="confirm_password_hint">Confirm Password</string>
+    <string name="full_name_hint">Full Name</string>
+    <string name="vehicle_number_hint">Vehicle Number (e.g., DL-3C-AB-1234)</string>
+    <string name="phone_number_hint">Phone Number</string>
+    <string name="login_btn_text">Sign In</string>
+    <string name="register_btn_text">Create Account</string>
+    <string name="forgot_password_link">Forgot Password?</string>
+    <string name="remember_me_checkbox">Remember Me</string>
+    <string name="no_account_prompt">Don\'t have an account? Sign Up</string>
+    <string name="already_have_account_prompt">Already have an account? Sign In</string>
+
+    <!-- Forgot Password Screen -->
+    <string name="forgot_password_title">Reset Password</string>
+    <string name="forgot_password_instruction">Enter your registered email address and we\'ll send you a link to reset your password.</string>
+    <string name="send_reset_link_btn">Send Reset Link</string>
+    <string name="back_to_login_btn">Back to Login</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_welcome">Welcome to Smart Park</string>
+    <string name="logout_btn">Log Out</string>
+    <string name="dashboard_desc">Configure your booking settings or review available parking spaces.</string>
+    <string name="btn_view_slots">View Parking Slots</string>
+    
+    <!-- Dashboard Stats -->
+    <string name="stat_total">Total Slots: %1$d</string>
+    <string name="stat_available">Available: %1$d</string>
+    <string name="stat_reserved">Reserved: %1$d</string>
+    <string name="stat_maintenance">Maintenance: %1$d</string>
+
+    <!-- Slots Screen -->
+    <string name="slots_title">Parking Slots</string>
+    <string name="no_slots_msg">No Parking Slots Available</string>
+    
+    <!-- Slot Alert Dialogs -->
+    <string name="dialog_book_title">Book Parking Slot</string>
+    <string name="dialog_book_message">Do you want to book slot %1$s?</string>
+    <string name="dialog_cancel">Cancel</string>
+    <string name="dialog_continue">Continue</string>
+    <string name="alert_reserved">Slot already reserved</string>
+    <string name="alert_maintenance">Slot unavailable</string>
+</resources>

@@ -1,0 +1,86 @@
+[
+    {
+        "merged": "com.apnigadi.smartpark.app-debug-41:/layout_activity_dashboard.xml.flat",
+        "source": "com.apnigadi.smartpark.app-main-43:/layout/activity_dashboard.xml"
+    },
+    {
+        "merged": "com.apnigadi.smartpark.app-debug-41:/layout_activity_login.xml.flat",
+        "source": "com.apnigadi.smartpark.app-main-43:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.apnigadi.smartpark.app-debug-41:/layout_activity_places.xml.flat",
+        "source": "com.apnigadi.smartpark.app-main-43:/layout/activity_places.xml"
+    },
+    {
+        "merged": "com.apnigadi.smartpark.app-debug-41:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.apnigadi.smartpark.app-main-43:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.apnigadi.smartpark.app-debug-41:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.apnigadi.smartpark.app-main-43:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.apnigadi.smartpark.app-debug-41:/layout_activity_register.xml.flat",
+        "source": "com.apnigadi.smartpark.app-main-43:/layout/activity_register.xml"
+    },
+    {
+        "merged": "com.apnigadi.smartpark.app-debug-41:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.apnigadi.smartpark.app-main-43:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.apnigadi.smartpark.app-debug-41:/drawable_ic_launcher_monochrome.xml.flat",
+        "source": "com.apnigadi.smartpark.app-main-43:/drawable/ic_launcher_monochrome.xml"
+    },
+    {
+        "merged": "com.apnigadi.smartpark.app-debug-41:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.apnigadi.smartpark.app-main-43:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.apnigadi.smartpark.app-debug-41:/layout_item_place.xml.flat",
+        "source": "com.apnigadi.smartpark.app-main-43:/layout/item_place.xml"
+    },
+    {
+        "merged": "com.apnigadi.smartpark.app-debug-41:/layout_activity_forgot_password.xml.flat",
+        "source": "com.apnigadi.smartpark.app-main-43:/layout/activity_forgot_password.xml"
+    },
+    {
+        "merged": "com.apnigadi.smartpark.app-debug-41:/layout_activity_slots.xml.flat",
+        "source": "com.apnigadi.smartpark.app-main-43:/layout/activity_slots.xml"
+    },
+    {
+        "merged": "com.apnigadi.smartpark.app-debug-41:/layout_activity_splash.xml.flat",
+        "source": "com.apnigadi.smartpark.app-main-43:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "com.apnigadi.smartpark.app-debug-41:/xml_backup_rules.xml.flat",
+        "source": "com.apnigadi.smartpark.app-main-43:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "com.apnigadi.smartpark.app-debug-41:/mipmap_ic_launcher_round.xml.flat",
+        "source": "com.apnigadi.smartpark.app-main-43:/mipmap/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.apnigadi.smartpark.app-debug-41:/layout_activity_booking.xml.flat",
+        "source": "com.apnigadi.smartpark.app-main-43:/layout/activity_booking.xml"
+    },
+    {
+        "merged": "com.apnigadi.smartpark.app-debug-41:/layout_item_slot.xml.flat",
+        "source": "com.apnigadi.smartpark.app-main-43:/layout/item_slot.xml"
+    },
+    {
+        "merged": "com.apnigadi.smartpark.app-debug-41:/layout_nav_header.xml.flat",
+        "source": "com.apnigadi.smartpark.app-main-43:/layout/nav_header.xml"
+    },
+    {
+        "merged": "com.apnigadi.smartpark.app-debug-41:/xml_data_extraction_rules.xml.flat",
+        "source": "com.apnigadi.smartpark.app-main-43:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.apnigadi.smartpark.app-debug-41:/menu_drawer_menu.xml.flat",
+        "source": "com.apnigadi.smartpark.app-main-43:/menu/drawer_menu.xml"
+    },
+    {
+        "merged": "com.apnigadi.smartpark.app-debug-41:/mipmap_ic_launcher.xml.flat",
+        "source": "com.apnigadi.smartpark.app-main-43:/mipmap/ic_launcher.xml"
+    }
+]

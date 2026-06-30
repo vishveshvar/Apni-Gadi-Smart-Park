@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/nav_dashboard"
+        android:title="🏠 Dashboard"/>
+
+    <item
+        android:id="@+id/nav_find_parking"
+        android:title="🅿 Find Parking"/>
+
+    <item
+        android:id="@+id/nav_my_bookings"
+        android:title="📄 My Bookings"/>
+
+    <item
+        android:id="@+id/nav_profile"
+        android:title="👤 Profile"/>
+
+    <item
+        android:id="@+id/nav_pass"
+        android:title="⭐ Parking Pass"/>
+
+    <item
+        android:id="@+id/nav_refer"
+        android:title="🎁 Refer and Earn"/>
+
+    <item
+        android:id="@+id/nav_payment"
+        android:title="💳 Payment History"/>
+
+    <item
+        android:id="@+id/nav_claims"
+        android:title="📝 Claims"/>
+
+    <item
+        android:id="@+id/nav_settings"
+        android:title="⚙ Settings"/>
+
+    <item
+        android:id="@+id/nav_about"
+        android:title="ℹ About"/>
+
+    <item
+        android:id="@+id/nav_logout"
+        android:title="🚪 Logout"/>
+
+</menu>
